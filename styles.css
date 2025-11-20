@@ -1,0 +1,30 @@
+*{
+  font-family: 'Alice', serif;
+  font-size: 24px;
+}
+h1{
+   color: #291B1A; 
+   font-size: 40px;
+}
+#ingredients,#preparation{
+   color: #291B1A; 
+   font-size: 150%;
+}
+p, li{
+  color: #573A37;
+}
+footer{
+  color: #F0E8C2;
+}
+main{
+  padding: 24px;
+  padding-top: 0px;
+}
+#pagina{
+    background-color: #F0E8C2;
+    margin: 100px 240px 48px 240px ;
+}
+img{
+  padding: 24px;
+  
+}
